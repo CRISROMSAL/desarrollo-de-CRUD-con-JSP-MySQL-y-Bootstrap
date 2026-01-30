@@ -40,12 +40,14 @@
                     <td><%= asignatura.getId() %></td>
                     <td><%= asignatura.getNombre() %></td>
                     <td><%= asignatura.getCodigo() %></td>
+                    
                     <td>
-                        <a href="editarAsignatura.jsp?id=<%= asignatura.getId() %>" class="btn btn-warning btn-sm">Editar</a>
+                        <a href="resultados.jsp?idAsig=<%= asignatura.getId() %>" class="btn btn-info btn-sm">Gestionar RA</a>
                         
+                        <a href="editarAsignatura.jsp?id=<%= asignatura.getId() %>" class="btn btn-warning btn-sm">Editar</a>
                         <a href="eliminarAsignatura.jsp?id=<%= asignatura.getId() %>" class="btn btn-danger btn-sm">Eliminar</a>
                     </td>
-                </tr>
+                    </tr>
                 <%
                     }
                 }

@@ -8,7 +8,7 @@ public class Database {
 
     // 1. Configuración de la conexión
     // Asegúrate de que el nombre de la base de datos es el que creamos (gestion_asignaturas_fp)
-    private static final String URL = "jdbc:mysql://localhost:3306/gestion_asignaturas_fp?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true";
+    private static final String URL = "jdbc:mysql://localhost:3306/gestion_asignatura_fp?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true";
     
     // 2. TUS DATOS DE MYSQL
     // IMPORTANTE: Si usas XAMPP, el usuario es "root" y la pass se deja vacía ""
